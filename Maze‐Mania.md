@@ -1,2 +1,9 @@
-
 we are excited to announce the creation of our new game "Maze Mania", during our brainstorming session, we were eager to create a game that seamlessly blended fun, excitement, and challenge. This fast-paced game engages players in a thrilling quest to navigate through a complex maze, locate hidden coins and escape. ensuring that it is not only captivating but also constantly keeps players on their toes.​ we wanted to ensure players wouldn't find it too easy to complete so we strategically made the levels harder and harder by putting more traps and creating a timer that will count down making it more difficult to find the hidden exit spot around each level.
+
+we first started on coding the maze, trying to figure out the layer out and size. when we got the initial concept of the structure of the maze, we started creating a block like character with simple movement with the w,a,s,d keys.
+
+after completing the concept idea of how the structure will look like , we swiftly started developing more complex code to make it look more like a game, so we added a background, some colours and we started to create a better shape for hour character, after finish this stage we started running into several issues within the maze , the character could walk straight through the walls and the transitioning from level 1 to level 2 was not working, so we had to research and we found out about coding collisions to the walls, we were rendering level 1 walls into level 2 , so we had to reassign the levels into new variables.
+
+we then worked on item in the maze such as coins, traps, health , time and health potions. the difficult part in this stage was to make the images appear on the screen, we fixed this by adding the images to assets and using the draw function.
+
+after completing all these different stage we simply added a main game menu and we now have a working game!
